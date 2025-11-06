@@ -1,0 +1,3 @@
+Rule,Confidence
+{bread} => {butter},0.75
+{butter} => {bread},1

@@ -1,0 +1,15 @@
+@relation hierarchical_clustering
+
+@attribute B numeric
+@attribute C numeric
+@attribute D numeric
+@attribute E numeric
+@attribute F numeric
+
+@data
+16,47,72,77,79
+0,37,57,65,66
+0,0,40,30,35
+0,0,0,31,23
+0,0,0,0,10
+0,0,0,0,0

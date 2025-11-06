@@ -1,0 +1,5 @@
+Itemset,Support
+{bread},0.8
+{butter},0.6
+{eggs},0.6
+{bread butter},0.6

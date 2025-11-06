@@ -1,0 +1,14 @@
+@relation market_basket
+
+@attribute Bread  {0,1}
+@attribute Milk   {0,1}
+@attribute Butter {0,1}
+@attribute Cheese {0,1}
+@attribute Eggs   {0,1}
+
+@data
+1,1,0,0,1
+1,1,1,0,0
+0,1,1,1,0
+1,0,1,1,1
+0,1,0,1,1

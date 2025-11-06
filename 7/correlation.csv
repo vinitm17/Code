@@ -1,0 +1,7 @@
+Attribute1,Attribute2,Correlation,Relation
+A,B,1,+ve
+A,C,0.129488,+ve
+A,D,-1,-ve
+B,C,0.129488,+ve
+B,D,-1,-ve
+C,D,-0.129488,-ve

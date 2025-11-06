@@ -1,0 +1,11 @@
+AGE_GROUP,INCOME_LEVEL,GENDER,DEVICE_USED,PURCHASE
+young,low,male,mobile,No
+young,medium,female,laptop,Yes
+middle,medium,male,desktop,Yes
+middle,high,female,laptop,Yes
+senior,low,female,mobile,No
+senior,medium,male,desktop,No
+young,high,male,laptop,Yes
+middle,low,female,mobile,No
+senior,high,female,laptop,Yes
+young,medium,male,desktop,Yes
